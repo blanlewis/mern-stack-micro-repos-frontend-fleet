@@ -16,7 +16,7 @@
     "@mui/material": "^9.6.0",
     "@mui/material-nextjs": "^9.6.0",
     "@mui/x-data-grid": "^9.20.0",
-    "@tms/shared-ui": "file:../mern-stack-micro-repos-shared-ui",
+    "@tms/shared-ui": "github:blanlewis/mern-stack-micro-repos-shared-ui",
     "leaflet": "^1.9.4",
     "next": "^16.5.3",
     "react": "^19.3.1",
